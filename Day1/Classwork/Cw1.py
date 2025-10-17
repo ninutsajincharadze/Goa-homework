@@ -1,0 +1,5 @@
+#1) შექმენით ცვლადი სახელად full_name რომელშიც შეინახავთ სრულ სახელს ტექსტურად,
+#  შემდეგ კი დაბეჭდეთ ცვლადი
+
+full_name = "Ninutsa Jintcharadze"
+print(full_name)
