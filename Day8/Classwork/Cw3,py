@@ -1,0 +1,14 @@
+# პარამეტრი
+# არგუმენტი
+
+# შექმენი ფუნქცია რომელსაც ექნება ერთი პარამეტრი სადაც გადაეცემა არგუმენტად რიცხვი,
+# შემდეგ კი დაბეჭდავს ეს რიცხვი ლუწია, თუ კენტი
+
+def even_or_odd(number):
+    if number % 2 == 0 :
+        print('even')
+    else :
+        print('odd')
+
+number = input("Enter a number: ")
+even_or_odd(int(number))

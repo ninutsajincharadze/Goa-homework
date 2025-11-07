@@ -5,8 +5,7 @@ sent = input("pick a sentence: ")
 if (len(sent)) % 2 == 0 :
     print(sent[int(len(sent) / 2 - 1 ) : int(len(sent) / 2 + 1)])
 if(len(sent)) % 2 != 0 :
-    print(sent[int(len(sent) / 2 + 1)])
-
+    print(sent[len(sent) // 2])
 # დავალებად მსგავსები
 
 
